@@ -14,6 +14,8 @@ gem "sqlite3", "~> 2.10"
 
 gem "carrierwave"
 
+gem "mini_magick"
+
 gem "net-ssh"
 
 # Use the Puma web server [https://github.com/puma/puma]
